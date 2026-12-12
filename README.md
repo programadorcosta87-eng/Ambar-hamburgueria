@@ -30,7 +30,7 @@ Nenhuma biblioteca externa, nenhum build step, nenhum backend.
 ## Estrutura do projeto
 
 ```
-ambar-site/
+Ambar-hamburgueria/
 ├── index.html          # Página principal
 ├── css/
 │   └── styles.css      # Estilos
@@ -52,7 +52,7 @@ Como é um site estático, em muitos navegadores você pode abrir o `index.html`
 ### Opção 2 — Servidor simples (Python)
 
 ```bash
-cd ambar-site
+cd Ambar-hamburgueria
 python3 -m http.server 8080
 ```
 
