@@ -82,8 +82,10 @@ const PHOTO = Object.freeze({
   'combo-classico': '1633633514457-1a49f9a82389', 'combo-bacon': '1561758033-d89a9ad46330', 'combo-dupla': '1768933227584-f9be340e7f1a',
   'batata-rustica': '1598679253544-2c97992403ea', 'batata-cheddar': '1579235813766-7950716249b3', 'aneis-cebola': '1639024471283-03518883512d',
   'cola-artesanal': '1574706226623-e5cc0da928c6', 'limonada-casa': '1573624658129-3f7856192f19', 'ipa-artesanal': '1663060435381-7a3d91a59836',
-  'brownie-sorvete': '1566855833528-35bcc17ae9ce'
-  /* milkshake-chocolate e cheesecake-vermelhas: sem foto ainda — usam a ilustração. Adicione aqui: 'id': '<photo-id do Unsplash>' */
+  'brownie-sorvete': '1566855833528-35bcc17ae9ce',
+  /* Fotos reais de sobremesas — autores e páginas de origem listados no README. */
+  'milkshake-chocolate': '1761637592257-3c5911ae5a3a',
+  'cheesecake-vermelhas': '1744421460450-80702774eb9e'
 });
 const VIDEO = Object.freeze({
   src: 'https://videos.pexels.com/video-files/4131833/4131833-hd_1920_1080_24fps.mp4',
