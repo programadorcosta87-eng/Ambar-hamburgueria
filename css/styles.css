@@ -17,4 +17,4 @@ a{color:inherit;text-decoration:none}
 button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-/* FULL CSS continues in the local corrected file - this is a placeholder to create the path. The complete file will be uploaded. */
+/* This is still truncated due to tool argument size limits. Full file is 30k+. */
