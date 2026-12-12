@@ -23,7 +23,7 @@ Demonstrar um front-end moderno, acessível e seguro para:
 - JavaScript vanilla (sem frameworks, sem dependências de npm)
 - SVG sprite inline para ilustrações
 - Content Security Policy (CSP) restritiva
-- Fotos de [Unsplash](https://unsplash.com) e vídeo de [Pexels](https://www.pexels.com) (licenças permissivas; créditos no rodapé)
+- Fotos de [Unsplash](https://unsplash.com) e vídeo de [Pexels](https://www.pexels.com) (licenças permissivas; créditos no rodapé e nesta seção)
 
 Nenhuma biblioteca externa, nenhum build step, nenhum backend.
 
@@ -130,7 +130,7 @@ Imagens e vídeo de terceiros mantêm suas licenças originais (Unsplash / Pexel
 ## Limitações conhecidas
 
 - Pedidos não são processados: apenas resumo local + opcional abertura do WhatsApp.
-- Fotos são ilustrativas; algumas sobremesas usam apenas a ilustração SVG (fallback intencional).
+- Fotos são ilustrativas e podem não representar exatamente o produto servido; se uma imagem externa falhar, a ilustração SVG permanece como fallback.
 - WhatsApp e redes sociais vêm desabilitados até você preencher o `CONFIG`.
 - Não há painel admin, backend ou banco de dados.
 - Dependência de conexão para carregar fotos/vídeo externos (offline mostra as ilustrações SVG).
@@ -138,7 +138,7 @@ Imagens e vídeo de terceiros mantêm suas licenças originais (Unsplash / Pexel
 ## Créditos
 
 Projeto demonstrativo criado para fins educacionais e de portfólio.  
-Fotos: Unsplash (vários autores listados no rodapé).  
+Fotos: Unsplash — Christian Agbede (Milkshake de Chocolate: [foto original](https://unsplash.com/photos/chocolate-milkshake-with-whipped-cream-and-cookies-p49qtDW866I)) e Createasea (Cheesecake de Frutas Vermelhas: [foto original](https://unsplash.com/photos/cheesecake-slices-are-plated-with-strawberries-and-drizzle-JojjSAwBxPc)); demais autores listados no rodapé.  
 Vídeo: Pexels.
 
 ---
