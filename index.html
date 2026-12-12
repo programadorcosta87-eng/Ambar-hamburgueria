@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw='; style-src 'self'; img-src data: https://images.unsplash.com https://images.pexels.com; connect-src 'none'; font-src 'none'; media-src https://videos.pexels.com; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Permissions-Policy" content="accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=(), interest-cohort=()">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a0908">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Âmbar — hamburgueria autoral (marca fictícia, projeto demonstrativo). Hambúrgueres artesanais, combos, batatas, bebidas e sobremesas.">
+<title>Âmbar Hamburgueria Autoral — Projeto demonstrativo</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%230a0908'/%3E%3Cpath d='M24 7c3 7 11 11 11 20a11 11 0 0 1-22 0c0-6 4-9 6-13 1 3 3 4 4 4 1-4 0-7 1-11z' fill='%23e3b25a'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1639020715395-487e2d63b927?auto=format&amp;fit=crop&amp;q=70&amp;w=640&amp;h=640" imagesrcset="https://images.unsplash.com/photo-1639020715395-487e2d63b927?auto=format&amp;fit=crop&amp;q=70&amp;w=640&amp;h=640 640w, https://images.unsplash.com/photo-1639020715395-487e2d63b927?auto=format&amp;fit=crop&amp;q=70&amp;w=1280&amp;h=1280 1280w" imagesizes="(max-width: 960px) 90vw, 480px" fetchpriority="high" referrerpolicy="no-referrer">
+<script id="boot">document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+<defs>
+<linearGradient id="g-shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".3"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></linearGradient>
+<linearGradient id="g-bun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7c371"/><stop offset=".55" stop-color="#d98a34"/><stop offset="1" stop-color="#a95a1c"/></linearGradient>
+<linearGradient id="g-bun2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d98f3f"/><stop offset="1" stop-color="#94501a"/></linearGradient>
+<radialGradient id="g-shadow"><stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="g-gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5d58c"/><stop offset="1" stop-color="#d9822b"/></linearGradient>
+<path id="s-bun-top" d="M100 304C100 176 188 100 300 100S500 176 500 304Q500 318 484 318L116 318Q100 318 100 304Z"/>
+<path id="s-bun-bot" d="M106 436L494 436Q496 490 440 494L160 494Q104 490 106 436Z"/>
+<rect id="s-patty" x="88" y="372" width="424" height="68" rx="30"/>
+<path id="s-cheese" d="M94 366L506 366L500 388L462 388Q456 388 454 394L446 428Q443 438 437 428L428 394Q426 388 420 388L196 388Q190 388 188 394L180 416Q177 424 172 416L164 394Q162 388 156 388L100 388Z"/>
+<path id="s-leaf" d="M84 318L516 318L516 330q-14 24-38 10t-38 0t-38 0t-38 0t-38 0t-38 0t-38 0t-38 0t-38 0t-38 0t-38 0L84 330Z"/>
+<g id="s-tomato"><ellipse cx="205" cy="344" rx="82" ry="16"/><ellipse cx="395" cy="344" rx="82" ry="16"/></g>
+<path id="s-bacon" d="M92 358q23-24 46 0t46 0t46 0t46 0t46 0t46 0t46 0t46 0t46 0" fill="none"/>
+<path id="s-glass" d="M64 44L136 44L130 180Q129 188 121 188L79 188Q71 188 70 180Z"/>
+</defs>
+
+<symbol id="art-burger" viewBox="70 80 460 440">
+<ellipse cx="300" cy="500" rx="215" ry="20" fill="url(#g-shadow)"/>
+<use href="#s-bun-bot" fill="url(#g-bun2)"/><use href="#s-bun-bot" fill="url(#g-shade)" opacity=".6"/>
+<use href="#s-patty" class="c-patty"/>
+<g fill="#000" opacity=".28"><ellipse cx="140" cy="398" rx="14" ry="4"/><ellipse cx="232" cy="422" rx="18" ry="4"/><ellipse cx="330" cy="404" rx="16" ry="4"/><ellipse cx="420" cy="424" rx="18" ry="4"/><ellipse cx="470" cy="396" rx="12" ry="4"/></g>
+<use href="#s-patty" fill="url(#g-shade)"/>
+<use href="#s-cheese" class="c-cheese"/><use href="#s-cheese" fill="url(#g-shade)" opacity=".5"/>
+<g class="x-bacon" stroke-linecap="round"><use href="#s-bacon" stroke="#8c2a1c" stroke-width="17"/><use href="#s-bacon" stroke="#e0907a" stroke-width="5" opacity=".6" transform="translate(0 -3)"/></g>
+<g class="x-onion" fill="none" stroke-width="6"><ellipse class="c-onion" cx="160" cy="358" rx="42" ry="10"/><ellipse class="c-onion" cx="252" cy="360" rx="42" ry="10"/><ellipse class="c-onion" cx="348" cy="360" rx="42" ry="10"/><ellipse class="c-onion" cx="440" cy="358" rx="42" ry="10"/></g>
+<g class="x-avocado"><path d="M96 350Q300 382 504 350L504 366Q300 398 96 366Z" fill="#9cc24a"/><path d="M96 350Q300 382 504 350L504 355Q300 387 96 355Z" fill="#d6e89a"/></g>
+<path class="c-sauce" d="M100 364q34 16 68 0t68 0t68 0t68 0t68 0t68 0" fill="none" stroke-width="9" stroke-linecap="round"/>
+<use href="#s-tomato" class="c-tomato"/><use href="#s-tomato" fill="url(#g-shade)" opacity=".6"/>
+<g fill="#fff" opacity=".25"><ellipse cx="205" cy="341" rx="56" ry="7"/><ellipse cx="395" cy="341" rx="56" ry="7"/></g>
+<use href="#s-leaf" class="c-leaf"/><use href="#s-leaf" fill="url(#g-shade)" opacity=".7"/>
+<use href="#s-bun-top" fill="url(#g-bun)"/><use href="#s-bun-top" fill="url(#g-shade)" opacity=".5"/>
+<g fill="#fff2d2"><ellipse cx="205" cy="190" rx="10" ry="5" transform="rotate(-25 205 190)"/><ellipse cx="262" cy="150" rx="10" ry="5" transform="rotate(10 262 150)"/><ellipse cx="330" cy="140" rx="10" ry="5" transform="rotate(-12 330 140)"/><ellipse cx="392" cy="178" rx="10" ry="5" transform="rotate(30 392 178)"/><ellipse cx="300" cy="205" rx="10" ry="5" transform="rotate(5 300 205)"/><ellipse cx="236" cy="246" rx="10" ry="5" transform="rotate(-35 236 246)"/><ellipse cx="368" cy="244" rx="10" ry="5" transform="rotate(22 368 244)"/><ellipse cx="438" cy="250" rx="10" ry="5" transform="rotate(-15 438 250)"/><ellipse cx="170" cy="256" rx="10" ry="5" transform="rotate(20 170 256)"/><ellipse cx="300" cy="274" rx="10" ry="5" transform="rotate(-8 300 274)"/><ellipse cx="428" cy="204" rx="10" ry="5" transform="rotate(40 428 204)"/><ellipse cx="172" cy="214" rx="10" ry="5" transform="rotate(-30 172 214)"/></g>
+<path d="M150 250C152 190 190 140 250 124" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="16" stroke-linecap="round"/>
+</symbol>
+
+<symbol id="art-fries" viewBox="0 0 200 200">
+<ellipse cx="100" cy="192" rx="62" ry="7" fill="url(#g-shadow)"/>
+<g class="c-fry" stroke="#c98a1c" stroke-opacity=".5" stroke-width="1">
+<rect x="94.5" y="30" width="11" height="82" rx="4" transform="rotate(-28 100 112)"/><rect x="94.5" y="38" width="11" height="82" rx="4" transform="rotate(-22 100 112)"/><rect x="94.5" y="26" width="11" height="82" rx="4" transform="rotate(-16 100 112)"/><rect x="94.5" y="36" width="11" height="82" rx="4" transform="rotate(-10 100 112)"/><rect x="94.5" y="28" width="11" height="82" rx="4" transform="rotate(-5 100 112)"/><rect x="94.5" y="40" width="11" height="82" rx="4" transform="rotate(0 100 112)"/><rect x="94.5" y="30" width="11" height="82" rx="4" transform="rotate(5 100 112)"/><rect x="94.5" y="36" width="11" height="82" rx="4" transform="rotate(10 100 112)"/><rect x="94.5" y="26" width="11" height="82" rx="4" transform="rotate(16 100 112)"/><rect x="94.5" y="38" width="11" height="82" rx="4" transform="rotate(22 100 112)"/><rect x="94.5" y="32" width="11" height="82" rx="4" transform="rotate(28 100 112)"/>
+</g>
+<g class="x-cheddar"><path d="M60 58Q80 76 100 62Q124 82 142 60L146 68Q124 98 100 82Q78 98 58 72Z" fill="#f0a21e"/><g fill="#8c2a1c"><rect x="74" y="56" width="8" height="5" rx="2"/><rect x="110" y="60" width="9" height="5" rx="2"/><rect x="92" y="48" width="8" height="5" rx="2"/><rect x="126" y="52" width="8" height="5" rx="2"/></g></g>
+<path class="c-box" d="M48 108L152 108L142 184Q141 191 134 191L66 191Q59 191 58 184Z"/>
+<path d="M48 108L152 108L142 184Q141 191 134 191L66 191Q59 191 58 184Z" fill="url(#g-shade)"/>
+<path d="M68 128H132L129 154H71Z" fill="url(#g-gold)" opacity=".95"/>
+<path d="M100 134c2 4 6 5 6 10a6 6 0 0 1-12 0c0-3 2-4 3-6 1 1 2 1 3-4z" fill="#14100b"/>
+</symbol>
+
+<symbol id="art-rings" viewBox="0 0 200 200">
+<ellipse cx="100" cy="188" rx="70" ry="7" fill="url(#g-shadow)"/>
+<g fill="none"><circle cx="70" cy="118" r="34" stroke="#d8963a" stroke-width="16"/><circle cx="70" cy="118" r="34" stroke="#f3cf7a" stroke-width="4" opacity=".7"/><circle cx="132" cy="118" r="34" stroke="#d8963a" stroke-width="16"/><circle cx="132" cy="118" r="34" stroke="#f3cf7a" stroke-width="4" opacity=".7"/><circle cx="101" cy="68" r="34" stroke="#e3a742" stroke-width="16"/><circle cx="101" cy="68" r="34" stroke="#f7dc90" stroke-width="4" opacity=".7"/></g>
+<path d="M150 150h38l-4 34a4 4 0 0 1-4 3h-22a4 4 0 0 1-4-3z" fill="#8c2a1c"/><ellipse cx="169" cy="150" rx="19" ry="5" fill="#c9442a"/>
+</symbol>
+
+<symbol id="art-glass" viewBox="0 0 200 200">
+<ellipse cx="100" cy="192" rx="46" ry="6" fill="url(#g-shadow)"/>
+<use href="#s-glass" class="c-liquid"/><use href="#s-glass" fill="url(#g-shade)" opacity=".6"/>
+<g class="x-ice" fill="#fff" fill-opacity=".36"><rect x="76" y="66" width="26" height="26" rx="6" transform="rotate(-12 89 79)"/><rect x="102" y="96" width="26" height="26" rx="6" transform="rotate(14 115 109)"/><rect x="78" y="126" width="26" height="26" rx="6" transform="rotate(8 91 139)"/></g>
+<g class="x-straw" stroke-linecap="round"><path d="M104 16L122 72" stroke="#c63a2b" stroke-width="7"/><path d="M104 16L122 72" stroke="#fff" stroke-width="2" stroke-dasharray="6 7" opacity=".8"/></g>
+<g class="x-foam"><path d="M62 46Q62 28 82 30Q92 14 108 24Q126 16 134 38Q142 44 138 52L62 52Z" fill="#fff6dd"/></g>
+<g class="x-lemon"><circle cx="138" cy="46" r="17" fill="#f1e05a"/><circle cx="138" cy="46" r="13" fill="#f9f1a1"/><path d="M138 33V59M125 46H151M129 37L147 55M147 37L129 55" stroke="#f1e05a" stroke-width="2"/></g>
+<path d="M74 54L78 176" stroke="#fff" stroke-opacity=".35" stroke-width="5" stroke-linecap="round"/>
+<use href="#s-glass" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="2"/>
+</symbol>
+
+<symbol id="art-shake" viewBox="0 0 200 200">
+<ellipse cx="100" cy="192" rx="48" ry="6" fill="url(#g-shadow)"/>
+<path class="c-shake" d="M56 76L144 76L130 182Q129 190 121 190L79 190Q71 190 70 182Z"/>
+<path d="M56 76L144 76L130 182Q129 190 121 190L79 190Q71 190 70 182Z" fill="url(#g-shade)" opacity=".6"/>
+<path d="M106 20L124 74" stroke="#c63a2b" stroke-width="7" stroke-linecap="round"/>
+<g fill="#fff6e6"><circle cx="70" cy="68" r="18"/><circle cx="100" cy="58" r="22"/><circle cx="130" cy="68" r="18"/><circle cx="100" cy="76" r="26"/></g>
+<path d="M76 70Q100 90 126 70" fill="none" stroke="#4a2a1e" stroke-width="5" stroke-linecap="round"/>
+<circle cx="102" cy="38" r="9" fill="#c0202e"/><path d="M102 30Q108 18 116 16" stroke="#3a7a2a" stroke-width="2.5" fill="none"/>
+<path d="M76 90L80 176" stroke="#fff" stroke-opacity=".3" stroke-width="5" stroke-linecap="round"/>
+</symbol>
+
+<symbol id="art-brownie" viewBox="0 0 200 200">
+<ellipse cx="100" cy="170" rx="86" ry="20" fill="#e9e1d2"/><ellipse cx="100" cy="166" rx="70" ry="14" fill="#fbf6ea"/>
+<ellipse cx="100" cy="180" rx="70" ry="8" fill="url(#g-shadow)"/>
+<path d="M44 112L112 100L150 124L82 140Z" fill="#4a2517"/><path d="M44 112L82 140L82 158L44 130Z" fill="#331809"/><path d="M82 140L150 124L150 142L82 158Z" fill="#2a1306"/>
+<path d="M52 114Q70 124 90 126Q112 122 134 124" fill="none" stroke="#7a4426" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+<circle cx="116" cy="80" r="30" fill="#f7e9c8"/><circle cx="116" cy="80" r="30" fill="url(#g-shade)" opacity=".6"/>
+<path d="M92 76Q100 98 116 90Q130 100 142 78Q138 62 116 54Q96 58 92 76Z" fill="#3a1d12" opacity=".92"/>
+<circle cx="116" cy="52" r="8" fill="#c0202e"/>
+<g fill="#e0b070"><circle cx="70" cy="118" r="3"/><circle cx="100" cy="126" r="3"/><circle cx="124" cy="116" r="3"/></g>
+</symbol>
+
+<symbol id="art-cake" viewBox="0 0 200 200">
+<ellipse cx="100" cy="170" rx="88" ry="20" fill="#e9e1d2"/><ellipse cx="100" cy="166" rx="72" ry="14" fill="#fbf6ea"/>
+<path d="M40 112L160 112L160 154L40 154Z" fill="#f6e3b4"/><path d="M40 142L160 142L160 156L40 156Z" fill="#8a5a2b"/>
+<path d="M40 112L160 112L176 92L58 92Z" fill="#fff3d2"/>
+<path d="M58 92L176 92L172 100Q150 112 120 100Q96 114 76 102Q64 104 58 92Z" fill="#b01c34"/>
+<path d="M40 112L160 112L160 122Q150 138 140 122Q128 140 116 122Q104 134 94 122Q82 138 70 122Q54 136 40 122Z" fill="#b01c34"/>
+<g fill="#7a0f2b"><circle cx="92" cy="86" r="9"/><circle cx="116" cy="82" r="10"/><circle cx="140" cy="88" r="8"/></g>
+<g fill="#e0475e" opacity=".7"><circle cx="89" cy="83" r="3"/><circle cx="113" cy="79" r="3"/><circle cx="137" cy="85" r="2.5"/></g>
+<path d="M40 112L160 112L160 154L40 154Z" fill="url(#g-shade)" opacity=".4"/>
+</symbol>
+
+<symbol id="art-combo" viewBox="0 0 240 226">
+<use href="#art-fries" x="2" y="34" width="112" height="112"/>
+<use href="#art-glass" x="138" y="22" width="96" height="96"/>
+<use href="#art-burger" x="36" y="62" width="168" height="160"/>
+</symbol>
+
+<symbol id="i-logo" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#0a0908" stroke="#e3b25a" stroke-width="1.5"/><path d="M24 7c3 7 11 11 11 20a11 11 0 0 1-22 0c0-6 4-9 6-13 1 3 3 4 4 4 1-4 0-7 1-11z" fill="url(#g-gold)"/><path d="M24 22c1.5 3.5 5 5 5 9a5 5 0 0 1-10 0c0-3 2-4 3-6 1 1.5 2 1.5 2-3z" fill="#c63a2b"/></symbol>
+
+<symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.2 10.2a1.5 1.5 0 0 0 1.5 1.2h8.2a1.5 1.5 0 0 0 1.5-1.1L20 8H6.2"/><circle cx="9.5" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-12M9 7V4h6v3"/></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 11 5 20 4c0 9-5 15-13 15M5 19c2-5 5-8 9-10"/></symbol>
+<symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-4 3-7 1 2 2 2.5 3 1.5 0-2-.5-3.5 0-5.5z"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5zM4 19a2 2 0 0 0 2 2h13"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+<symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.4 18.8L4 20z"/><path d="M9 9c.5 2.5 2.5 4.5 5 5l1.2-1.2-2-1-.8.8c-1-.4-1.8-1.2-2.2-2.2l.8-.8-1-2L9 9z"/></symbol>
+<symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6"/></symbol>
+<symbol id="i-facebook" viewBox="0 0 24 24"><path d="M14 8h2.5V4.5H14a3.5 3.5 0 0 0-3.5 3.5v2H8V13h2.5v7.5H14V13h2.5l.5-3h-3V8.2c0-.1.1-.2 0-.2z"/></symbol>
+<symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.5v5l4.5-2.5z"/></symbol>
+</svg>
+
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="site-header" id="topo">
+ <div class="wrap header-in">
+  <a class="brand" href="#inicio" aria-label="Âmbar Hamburgueria Autoral — início">
+   <svg class="logo" aria-hidden="true" focusable="false"><use href="#i-logo"/></svg>
+   <span class="brand-txt"><span class="brand-name">ÂMBAR</span><span class="brand-sub">Hamburgueria autoral</span></span>
+  </a>
+  <nav class="nav" id="site-nav" aria-label="Principal">
+   <ul>
+    <li><a href="#inicio">Início</a></li>
+    <li><a href="#cardapio">Cardápio</a></li>
+    <li><a href="#sobre">Sobre nós</a></li>
+    <li><a href="#diferenciais">Diferenciais</a></li>
+    <li><a href="#depoimentos">Depoimentos</a></li>
+    <li><a href="#contato">Contato</a></li>
+   </ul>
+   <button type="button" class="btn btn-primary nav-cta" data-open-cart>Fazer pedido</button>
+  </nav>
+  <div class="header-actions">
+   <button type="button" class="btn btn-primary btn-sm header-cta" data-open-cart>Fazer pedido</button>
+   <button type="button" class="icon-btn cart-btn" id="cart-open" data-open-cart aria-label="Abrir pedido, 0 itens">
+    <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-cart"/></svg>
+    <span class="badge" id="cart-badge" aria-hidden="true">0</span>
+   </button>
+   <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu">
+    <svg class="icon i-open" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg>
+    <svg class="icon i-close" aria-hidden="true" focusable="false"><use href="#i-close"/></svg>
+   </button>
+  </div>
+ </div>
+</header>
+
+<main id="conteudo" tabindex="-1">
+<noscript><p class="noscript">Este site precisa de JavaScript para exibir o cardápio e o pedido. Ative o JavaScript no navegador.</p></noscript>
+
+<section class="hero" id="inicio" aria-labelledby="hero-title">
+ <div class="wrap hero-grid">
+  <div class="hero-copy">
+   <p class="eyebrow">Hamburgueria autoral</p>
+   <h1 id="hero-title"><span>Feito na brasa.</span><span class="grad">Servido com assinatura.</span></h1>
+   <p class="lead">Blends exclusivos moídos no dia, brioche de fermentação lenta e molhos autorais. Um hambúrguer pensado do primeiro ao último detalhe — para quem leva a mordida a sério.</p>
+   <div class="cta-row">
+    <a class="btn btn-primary" href="#cardapio">Ver cardápio <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
+    <button type="button" class="btn btn-ghost" data-open-cart>Fazer pedido</button>
+   </div>
+   <div class="quality" role="group" aria-label="Indicadores de qualidade">
+    <div><strong>180 g</strong><span>de blend exclusivo</span></div>
+    <div><strong>48 h</strong><span>de fermentação do pão</span></div>
+    <div><strong>Na hora</strong><span>montado após o pedido</span></div>
+   </div>
+  </div>
+  <div class="hero-art" id="hero-art">
+   <div class="halo"></div>
+   <svg class="ring" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="98" fill="none" stroke="#e3b25a" stroke-width=".5" stroke-dasharray="2 5"/><circle cx="100" cy="100" r="84" fill="none" stroke="#e3b25a" stroke-width=".4" stroke-dasharray="1 7"/></svg>
+   <div class="embers" id="embers" aria-hidden="true"></div>
+   <div class="parallax"><div class="float hero-photo-host" id="hero-host"><svg class="art v-hero" role="img" aria-label="Ilustração de um hambúrguer artesanal com bacon, queijo, tomate e alface" focusable="false"><use href="#art-burger" width="100%" height="100%"/></svg></div></div>
+   <span class="chip-float chip-a">Cheddar maturado</span>
+   <span class="chip-float chip-b">Brioche artesanal</span>
+   <span class="chip-float chip-c">Bacon defumado</span>
+  </div>
+ </div>
+ <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee-track"><div class="marquee-group"><span>Blend exclusivo</span><span class="sep">✦</span><span>Brioche artesanal</span><span class="sep">✦</span><span>Cheddar maturado</span><span class="sep">✦</span><span>Bacon defumado</span><span class="sep">✦</span><span>Molhos autorais</span><span class="sep">✦</span><span>Feito na hora</span><span class="sep">✦</span></div></div></div>
+</section>
+
+<section class="section" id="cardapio" aria-labelledby="menu-title">
+ <div class="wrap">
+  <div class="section-head center reveal">
+   <p class="eyebrow">O cardápio</p>
+   <h2 id="menu-title">Escolha sua assinatura</h2>
+   <p class="lead">Itens e preços demonstrativos. Toque em um item para ver os detalhes ou adicione direto ao seu pedido.</p>
+  </div>
+  <div class="filters" id="filters" role="group" aria-label="Filtrar cardápio por categoria"></div>
+  <p class="menu-count" id="menu-count" aria-live="polite"></p>
+  <ul class="menu-grid" id="menu-grid"></ul>
+ </div>
+</section>
+
+<section class="section" id="sobre" aria-labelledby="about-title">
+ <div class="wrap about-grid">
+  <div class="about-card reveal">
+   <svg class="about-mark" aria-hidden="true" focusable="false"><use href="#i-logo"/></svg>
+   <figure class="about-video" id="about-video-fig" hidden>
+    <video id="about-video" muted loop playsinline preload="none" aria-label="Vídeo ilustrativo: hambúrguer sendo grelhado"></video>
+    <button type="button" class="icon-btn vid-toggle" id="vid-toggle" data-playing="true" aria-label="Pausar vídeo"><svg class="icon i-pause" aria-hidden="true" focusable="false"><use href="#i-pause"/></svg><svg class="icon i-play" aria-hidden="true" focusable="false"><use href="#i-play"/></svg></button>
+    <figcaption>Vídeo: K, via Pexels</figcaption>
+   </figure>
+   <div class="facts">
+    <div><strong>2014</strong><span>ano de fundação<br>(fictício)</span></div>
+    <div><strong>180 g</strong><span>de blend por<br>hambúrguer</span></div>
+    <div><strong>48 h</strong><span>de fermentação<br>do brioche</span></div>
+   </div>
+  </div>
+  <div class="about-copy reveal">
+   <p class="eyebrow">Sobre nós</p>
+   <h2 id="about-title">Uma casa dedicada ao ofício do hambúrguer</h2>
+   <p>Tudo começou numa cozinha pequena e numa chapa emprestada. A chef Helena e o padeiro Tomás — personagens fictícios deste projeto — apostaram numa ideia simples: tratar o hambúrguer com o mesmo rigor de um prato à la carte.</p>
+   <blockquote>Menos ingredientes. Mais intenção.</blockquote>
+   <ul class="pillars">
+    <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-leaf"/></svg><span><b>Ingredientes selecionados.</b> Cortes bovinos moídos no dia, queijos maturados e vegetais de entrega diária.</span></li>
+    <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-flame"/></svg><span><b>Preparo artesanal.</b> A carne vai à chapa e à brasa só depois do pedido; o pão é tostado na manteiga.</span></li>
+    <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-book"/></svg><span><b>Receitas autorais.</b> Molhos e blends criados e ajustados em pequenas bateladas.</span></li>
+   </ul>
+   <p class="note">História, nomes e datas desta seção são fictícios e criados para um projeto demonstrativo.</p>
+  </div>
+ </div>
+</section>
+
+<section class="section features" id="diferenciais" aria-labelledby="feat-title">
+ <div class="wrap">
+  <div class="section-head center reveal">
+   <p class="eyebrow">Diferenciais</p>
+   <h2 id="feat-title">O que torna cada Âmbar único</h2>
+  </div>
+  <ul class="feature-grid" id="feature-grid">
+   <li class="feature reveal"><span class="num" aria-hidden="true">01</span><span class="ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-leaf"/></svg></span><h3>Ingredientes selecionados</h3><p>Fornecedores escolhidos a dedo, cortes nobres e vegetais frescos todos os dias.</p></li>
+   <li class="feature reveal"><span class="num" aria-hidden="true">02</span><span class="ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg></span><h3>Preparado na hora</h3><p>Nada fica esperando sob lâmpada: cada hambúrguer é montado depois do seu pedido.</p></li>
+   <li class="feature reveal"><span class="num" aria-hidden="true">03</span><span class="ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-book"/></svg></span><h3>Receitas exclusivas</h3><p>Blends, molhos e combinações autorais que você só encontra aqui.</p></li>
+   <li class="feature reveal"><span class="num" aria-hidden="true">04</span><span class="ico"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-heart"/></svg></span><h3>Atendimento de qualidade</h3><p>Uma equipe atenta, que conhece cada item do cardápio e cuida de cada detalhe.</p></li>
+  </ul>
+ </div>
+</section>
+
+<section class="section" id="depoimentos" aria-labelledby="testi-title">
+ <div class="wrap">
+  <div class="section-head reveal">
+   <p class="eyebrow">Depoimentos</p>
+   <h2 id="testi-title">O que dizem por aí</h2>
+   <p class="lead">Textos demonstrativos, escritos para este projeto. Não são avaliações de clientes reais.</p>
+  </div>
+  <div class="testi-bar" id="testi-bar">
+   <button type="button" class="icon-btn" id="testi-prev" aria-label="Depoimento anterior"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-left"/></svg></button>
+   <button type="button" class="icon-btn" id="testi-next" aria-label="Próximo depoimento"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></button>
+  </div>
+  <ul class="testi-track" id="testi-track" tabindex="0" aria-label="Depoimentos demonstrativos">
+   <li class="testi"><p>O pão macio, a carne no ponto e aquele cheddar derretido. Exemplo de comentário para ilustrar o layout.</p><footer><span class="avatar" aria-hidden="true">M</span><span>Marina, cliente fictícia<span class="fict">Fictício</span></span></footer></li>
+   <li class="testi"><p>Texto ilustrativo: o bacon crocante combinou perfeitamente com o molho da casa. Nada disso é uma avaliação real.</p><footer><span class="avatar" aria-hidden="true">R</span><span>Rafael, cliente fictício<span class="fict">Fictício</span></span></footer></li>
+   <li class="testi"><p>Comentário demonstrativo sobre o atendimento rápido e atencioso. Personagem criado apenas para o projeto.</p><footer><span class="avatar" aria-hidden="true">C</span><span>Camila, cliente fictícia<span class="fict">Fictício</span></span></footer></li>
+   <li class="testi"><p>Exemplo de elogio à batata cheddar e bacon. Este depoimento não representa nenhuma pessoa real.</p><footer><span class="avatar" aria-hidden="true">D</span><span>Diego, cliente fictício<span class="fict">Fictício</span></span></footer></li>
+  </ul>
+ </div>
+</section>
+
+<section class="section" id="contato" aria-labelledby="contact-title">
+ <div class="wrap">
+  <div class="section-head reveal">
+   <p class="eyebrow">Contato</p>
+   <h2 id="contact-title">Venha nos visitar</h2>
+   <p class="lead">Todas as informações abaixo são demonstrativas.</p>
+  </div>
+  <div class="contact-grid">
+   <div class="panel reveal">
+    <h3>Informações</h3>
+    <ul class="info-list">
+     <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg><address>Rua das Brasas, 000 — Bairro Exemplo<small>Endereço fictício (demonstrativo)</small></address></li>
+     <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span>(00) 0000-0000<small>Telefone fictício (demonstrativo)</small></span></li>
+    </ul>
+    <div class="contact-actions">
+     <button type="button" class="btn btn-primary" id="contact-wa"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg> Falar pelo WhatsApp</button>
+     <p class="contact-note" id="contact-wa-note" hidden>O número de WhatsApp ainda não foi configurado. Defina <code>CONFIG.whatsappNumber</code> em <code>js/app.js</code>.</p>
+    </div>
+    <div class="socials" data-social-list role="group" aria-label="Redes sociais"></div>
+   </div>
+   <div class="panel reveal">
+    <h3>Horários <small class="fict">Ilustrativos</small></h3>
+    <table class="hours">
+     <caption class="sr-only">Horários de funcionamento ilustrativos</caption>
+     <tbody>
+      <tr><th scope="row">Segunda</th><td>Fechado</td></tr>
+      <tr><th scope="row">Terça a quinta</th><td>18h – 23h</td></tr>
+      <tr><th scope="row">Sexta e sábado</th><td>18h – 00h</td></tr>
+      <tr><th scope="row">Domingo</th><td>17h – 22h</td></tr>
+     </tbody>
+    </table>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="site-footer">
+ <div class="wrap">
+  <div class="foot-grid">
+   <div>
+    <a class="brand" href="#inicio" aria-label="Âmbar — voltar ao início"><svg class="logo" aria-hidden="true" focusable="false"><use href="#i-logo"/></svg><span class="brand-txt"><span class="brand-name">ÂMBAR</span><span class="brand-sub">Hamburgueria autoral</span></span></a>
+    <p class="note">Marca fictícia criada para um projeto demonstrativo.</p>
+   </div>
+   <nav aria-label="Rodapé"><h3>Navegação</h3><ul><li><a href="#inicio">Início</a></li><li><a href="#cardapio">Cardápio</a></li><li><a href="#sobre">Sobre nós</a></li><li><a href="#diferenciais">Diferenciais</a></li><li><a href="#depoimentos">Depoimentos</a></li><li><a href="#contato">Contato</a></li></ul></nav>
+   <div><h3>Contato</h3><p>Rua das Brasas, 000 — Bairro Exemplo<br>(00) 0000-0000<br><small>Dados fictícios</small></p></div>
+   <div><h3>Redes sociais</h3><div class="socials" data-social-list role="group" aria-label="Redes sociais no rodapé"></div></div>
+  </div>
+  <div class="copy"><span>© <span id="year">2026</span> Âmbar — projeto demonstrativo. Todos os direitos reservados.</span><span>Fotos ilustrativas — veja os créditos abaixo.</span></div>
+  <p class="credits">Fotos de Unsplash (licença Unsplash): Manu Ros, Zoshua Colah, Eaters Collective, Anto Meneghini, Erik Odiin, Logan Weaver, Miri Mina, Esperanza Doronila, Lukas Ballier, Vlad Tchompalov, Monica di Loxley, João Pedro Freitas, Eduardo Barrios, Jonathan Borba e amirali mirhashemian. Vídeo de K, via Pexels (licença Pexels). As imagens são ilustrativas e podem não representar exatamente cada item do cardápio demonstrativo. Quando uma foto não carrega, o site mostra uma ilustração vetorial no lugar.</p>
+  <p class="credits"><strong>Privacidade:</strong> as fotos e o vídeo são carregados dos servidores do Unsplash e do Pexels, que recebem o endereço IP e o navegador de quem visita. Este site não usa cookies, rastreadores nem análises e não envia dados do pedido a ninguém — o resumo só sai se você copiar ou abrir o WhatsApp.</p>
+ </div>
+</footer>
+
+<dialog class="modal" id="detail-dialog" aria-labelledby="detail-title" aria-describedby="detail-desc">
+ <div class="modal-inner">
+  <button type="button" class="icon-btn modal-close" data-close aria-label="Fechar detalhes"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button>
+  <div class="modal-art" id="detail-art"></div>
+  <div class="modal-info">
+   <p class="eyebrow" id="detail-cat"></p>
+   <h2 id="detail-title"></h2>
+   <p id="detail-desc"></p>
+   <h3 class="mini-title">Ingredientes</h3>
+   <ul class="chips" id="detail-ingredients"></ul>
+   <p class="note" id="detail-note"></p>
+   <div class="modal-foot"><p class="price" id="detail-price"></p><button type="button" class="btn btn-primary" id="detail-add"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg> Adicionar ao pedido</button></div>
+  </div>
+ </div>
+</dialog>
+
+<dialog class="drawer" id="cart-dialog" aria-labelledby="cart-title">
+ <div class="drawer-inner">
+  <div class="drawer-head">
+   <div><h2 id="cart-title">Seu pedido</h2><small id="cart-sub">Nenhum item</small></div>
+   <button type="button" class="icon-btn" data-close aria-label="Fechar pedido"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button>
+  </div>
+  <div class="drawer-body">
+   <div class="empty" id="cart-empty">
+    <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-cart"/></svg>
+    <p>Seu pedido está vazio. Escolha algo no cardápio.</p>
+    <button type="button" class="btn btn-primary" id="goto-menu">Ver cardápio</button>
+   </div>
+   <ul id="cart-list" aria-label="Itens do pedido"></ul>
+   <div id="cart-extra" hidden>
+    <fieldset class="fulfil">
+     <legend>Como receber</legend>
+     <label class="opt"><input type="radio" name="fulfil" value="retirada" checked><span>Retirada no balcão <small>— sem taxa</small></span></label>
+     <label class="opt"><input type="radio" name="fulfil" value="entrega"><span>Entrega <small>— taxa demonstrativa</small></span></label>
+    </fieldset>
+    <label class="notes-label" for="cart-notes">Observações (opcional, até 140 caracteres)</label>
+    <textarea id="cart-notes" maxlength="140" autocomplete="off" placeholder="Ex.: sem cebola"></textarea>
+   </div>
+  </div>
+  <div class="drawer-foot">
+   <dl class="totals">
+    <div><dt>Subtotal</dt><dd id="t-sub">R$ 0,00</dd></div>
+    <div><dt id="t-fee-label">Retirada</dt><dd id="t-fee">R$ 0,00</dd></div>
+    <div class="grand"><dt>Total</dt><dd id="t-total">R$ 0,00</dd></div>
+   </dl>
+   <div class="foot-actions">
+    <button type="button" class="btn btn-primary" id="btn-wa" disabled><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg> Enviar pelo WhatsApp</button>
+    <button type="button" class="btn btn-ghost" id="btn-copy" disabled><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-copy"/></svg> Copiar resumo do pedido</button>
+    <div class="row"><button type="button" class="link-btn" id="btn-clear" disabled><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-trash"/></svg><span id="btn-clear-lbl">Esvaziar pedido</span></button></div>
+   </div>
+   <p class="status" id="cart-status" role="status"></p>
+   <textarea id="cart-fallback" readonly hidden aria-label="Resumo do pedido para copiar manualmente"></textarea>
+   <p class="fine">Este site é demonstrativo: nenhum pedido é enviado, cobrado ou processado automaticamente. Pagamento não está implementado. O pedido fica salvo apenas nesta aba do navegador.</p>
+   <p class="sr-only" id="cart-live" aria-live="polite"></p>
+  </div>
+ </div>
+</dialog>
+
+<div class="toast" id="toast" popover="manual" aria-hidden="true"></div>
+<p class="sr-only" id="page-live" aria-live="polite"></p>
+<script src="js/app.js" defer></script>
+</body>
+</html>
