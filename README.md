@@ -1,124 +1,95 @@
 # Âmbar — Hamburgueria Autoral
 
-**Projeto demonstrativo** de site institucional e cardápio interativo para uma hamburgueria fictícia.
+Projeto demonstrativo de site institucional e cardápio interativo para uma hamburgueria fictícia. Marca, produtos, preços, depoimentos, endereço e contatos são ilustrativos; nenhum pedido real é processado.
 
-Marca, história, nomes, preços, depoimentos, endereço e contatos são **fictícios**. Nenhum pedido real é processado, cobrado ou enviado automaticamente.
-
-## Status e publicação
+## Publicação
 
 - **Hospedagem:** Vercel.
-- **Repositório e versionamento:** GitHub.
+- **Código-fonte e versionamento:** GitHub.
 - **Versão:** 1.0.0.
-- **Tipo de publicação:** site estático em produção.
+- **Formato:** site estático.
 - **GitHub Pages:** não utilizado.
 
-O GitHub é utilizado para armazenar e versionar o código-fonte. A hospedagem do site é feita pela Vercel.
+## Funcionalidades
 
-## Objetivo e funcionalidades
-
-Demonstrar um front-end moderno, responsivo, acessível e com foco em segurança:
-
-- Apresentação institucional da marca fictícia.
-- Cardápio interativo com filtros por categoria.
-- Ilustrações SVG e fotografias ilustrativas dos produtos.
-- Detalhes dos produtos.
-- Carrinho demonstrativo com alteração de quantidades e cálculo de valores.
-- Resumo do pedido que pode ser copiado ou preparado para abertura no WhatsApp, quando configurado.
-- Layout responsivo, tema escuro e respeito a `prefers-reduced-motion`.
+- Apresentação institucional.
+- Cardápio com filtros por categoria e detalhes dos produtos.
+- Carrinho demonstrativo com ajuste de quantidades e cálculo de valores.
+- Resumo do pedido para copiar ou abrir no WhatsApp, quando configurado.
+- Layout responsivo, tema escuro, navegação por teclado e suporte a preferência por movimento reduzido.
 
 ## Tecnologias e ferramentas
 
-- HTML5 semântico.
-- CSS moderno (variáveis, Grid, Flexbox, animações e `backdrop-filter`).
-- JavaScript vanilla, sem framework ou dependências de npm.
-- SVG inline para ilustrações.
-- Content Security Policy (CSP) e cabeçalhos de segurança configurados.
+- HTML5, CSS moderno e JavaScript vanilla.
+- SVG para ilustrações.
 - Git e GitHub para versionamento.
 - GitHub Actions para verificações automatizadas.
-- Vercel para hospedagem e publicação.
+- Vercel para hospedagem.
 - Python para servidor local e validação estrutural.
-- Node.js para execução opcional com o pacote `serve`.
+- Node.js e pacote `serve` como alternativa de servidor local.
 - Unsplash e Pexels como provedores de mídia externa.
 
-O projeto é um site estático: não possui backend, banco de dados ou processo de build.
+Não há framework, dependências de npm obrigatórias, backend, banco de dados ou etapa de build.
 
-## Estrutura do projeto
+## Estrutura
 
 ```
 Ambar-hamburgueria/
 ├── .github/
 │   └── workflows/
-│       └── quality.yml       # Verificações automatizadas no GitHub Actions
+│       └── quality.yml
 ├── css/
-│   └── styles.css            # Estilos
+│   └── styles.css
 ├── js/
-│   └── app.js                # Cardápio, carrinho e interface
+│   └── app.js
 ├── scripts/
-│   └── validate_site.py      # Validação estrutural do site
-├── index.html                # Página principal
-├── vercel.json               # Cabeçalhos HTTP de segurança
+│   └── validate_site.py
+├── index.html
+├── vercel.json
 ├── README.md
 ├── SECURITY.md
 ├── LICENSE
 └── .gitignore
 ```
 
-## Como executar localmente
+## Execução local
 
-É recomendado usar um servidor HTTP local, em vez de abrir o arquivo diretamente com `file://`.
+Na pasta do projeto, inicie um servidor HTTP com uma das opções:
 
-### Python
-
-Na pasta do projeto, execute:
-
+**Python**
 ```bash
 python3 -m http.server 8080
 ```
 
-Depois, abra o endereço local `localhost` na porta `8080` no navegador.
-
-### Node.js (alternativa)
-
-Com Node.js instalado, também é possível executar:
-
+**Node.js**
 ```bash
 npx serve .
 ```
 
-## Configuração opcional
+Acesse `localhost` na porta `8080` ao usar Python. O servidor alternativo informa o endereço local no terminal.
 
-Para personalizar os contatos demonstrativos, edite o objeto `CONFIG` no início de `js/app.js`:
+## Configuração de contatos
+
+Os valores opcionais ficam no objeto `CONFIG`, no início de `js/app.js`:
 
 ```js
 const CONFIG = Object.freeze({
-  // Número com DDI + DDD, apenas dígitos. Vazio = desativado.
   whatsappNumber: '',
-
-  // URLs HTTPS completas. Vazio = link não configurado.
   social: Object.freeze({
     instagram: '',
     facebook: '',
     youtube: ''
   }),
-
-  deliveryFeeCents: 800, // taxa demonstrativa: R$ 8,00
-  maxQty: 20             // limite por item
+  deliveryFeeCents: 800,
+  maxQty: 20
 });
 ```
 
-- **WhatsApp:** com um número válido configurado, o botão abre o WhatsApp com o resumo preenchido. A mensagem só é enviada se a pessoa confirmar no aplicativo.
-- **Redes sociais:** configure URLs HTTPS reais para ativar os respectivos links.
-- Não existem variáveis de ambiente, arquivos `.env` ou secrets necessários para executar o site.
+Informe o número do WhatsApp com DDI e DDD, somente dígitos, e URLs HTTPS para as redes sociais. Campos vazios mantêm essas opções desativadas. O WhatsApp abre uma mensagem preenchida, mas o envio depende da confirmação da pessoa no aplicativo.
 
-> Antes de divulgar o site como negócio real, substitua todos os dados fictícios e configure contatos e informações verdadeiras.
+## Verificações
 
-## Verificações automatizadas
-
-O workflow **Quality checks**, configurado em `.github/workflows/quality.yml`, é executado em pull requests e em atualizações da branch `main`. Ele verifica:
-
-- Sintaxe JavaScript com `node --check js/app.js`.
-- Arquivos obrigatórios, estrutura HTML, idioma, metadados, IDs duplicados, âncoras e recursos locais.
-- Presença dos cabeçalhos de segurança esperados em `vercel.json`.
+O workflow **Quality checks** é executado em pull requests e atualizações da branch principal. Ele verifica a sintaxe JavaScript, arquivos e estrutura HTML, referências a recursos locais e os cabeçalhos de segurança definidos na configuração de hospedagem.
 
 Para executar a validação estrutural localmente:
 
@@ -126,44 +97,28 @@ Para executar a validação estrutural localmente:
 python3 scripts/validate_site.py
 ```
 
-Essas verificações são automatizadas e estruturais; não substituem testes completos em navegadores, auditoria dinâmica de segurança ou avaliação manual de acessibilidade.
+Essas verificações não substituem testes completos em navegadores, auditoria dinâmica de segurança ou avaliação formal de acessibilidade.
 
-## Segurança e privacidade
+## Segurança, privacidade e acessibilidade
 
-- Política CSP restritiva e cabeçalhos HTTP de segurança configurados em `vercel.json`.
-- Dados inseridos na interface são tratados com APIs como `textContent` e `createElement`, evitando inserir conteúdo do usuário como HTML.
-- Observações do pedido passam por limpeza e limite de tamanho.
-- O carrinho é armazenado somente em `sessionStorage` na sessão/aba atual; não é enviado a um servidor.
+- A configuração de hospedagem define uma Content Security Policy (CSP) e outros cabeçalhos HTTP de segurança.
+- A interface utiliza APIs como `textContent` e `createElement` para inserir conteúdo, e limita e higieniza as observações do pedido.
+- O carrinho permanece no `sessionStorage` da sessão/aba atual e não é enviado a um servidor.
 - Links externos configurados usam `rel="noopener noreferrer"`.
-- Não há cookies próprios, analytics ou rastreadores de terceiros implementados. O carregamento de imagens e vídeo de serviços externos pode revelar ao respectivo provedor dados técnicos da conexão, como o endereço IP.
-- Como não há backend, o projeto não implementa autenticação, banco de dados ou processamento remoto de pedidos.
+- Não há cookies próprios, analytics ou rastreadores de terceiros implementados. Serviços externos de mídia podem receber dados técnicos da conexão, como o endereço IP.
+- O site inclui skip link, landmarks, foco visível, labels, textos alternativos e navegação por teclado.
+- Não há autenticação, processamento remoto de pedidos ou armazenamento em servidor.
 
-Consulte o arquivo **SECURITY.md** para orientações de segurança e comunicação responsável de vulnerabilidades.
+Consulte **SECURITY.md** para orientações de segurança e comunicação de vulnerabilidades.
 
-## Acessibilidade
+## Limitações
 
-O projeto inclui recursos como skip link, landmarks, foco visível, labels e textos alternativos, navegação por teclado e respeito à preferência `prefers-reduced-motion`. A presença desses recursos não significa que uma auditoria formal de conformidade tenha sido realizada.
+Este projeto é apenas demonstrativo. Não possui checkout, pagamento, banco de dados, painel administrativo ou backend. O carrinho é temporário e local. Produtos, preços, marca, endereço e depoimentos devem ser substituídos por informações reais antes de qualquer uso comercial. Imagens e vídeos externos dependem da disponibilidade dos respectivos provedores.
 
-## Hospedagem e publicação
+## Créditos e licença
 
-A hospedagem e a publicação do site são realizadas pela **Vercel**. O repositório **GitHub** mantém o código-fonte e o histórico de alterações. A configuração de hospedagem e os cabeçalhos HTTP estão no arquivo `vercel.json`.
-
-**GitHub Pages não é utilizado neste projeto.**
-
-## Limitações conhecidas
-
-- Este é um projeto demonstrativo; os produtos, preços, marca, endereço e depoimentos não representam um estabelecimento real.
-- O carrinho é local e temporário. Não há checkout, pagamento, banco de dados, painel administrativo ou backend.
-- O resumo pode ser copiado; o WhatsApp só abre com o número configurado e não envia mensagens automaticamente.
-- Fotos e vídeo são recursos externos e dependem de conexão. Ilustrações SVG funcionam como alternativa visual para imagens de produtos quando a foto não carrega.
-- WhatsApp e redes sociais permanecem desativados até que dados reais sejam configurados.
-
-## Créditos e licenças
-
-Projeto demonstrativo criado para fins educacionais e de portfólio.
-
-O código-fonte é distribuído sob a licença **MIT** (consulte o arquivo **LICENSE**). Imagens e vídeo de terceiros permanecem sujeitos às respectivas licenças e condições de uso dos provedores; os créditos das fotografias utilizadas estão no rodapé do site e nas referências mantidas no projeto.
+Projeto criado para fins educacionais e de portfólio. O código-fonte é distribuído sob a licença **MIT**, descrita em **LICENSE**. Imagens e vídeos de terceiros seguem as licenças e condições dos respectivos provedores; os créditos estão no rodapé do site e nas referências do projeto.
 
 ---
 
-**Este repositório não deve conter senhas, tokens, chaves de API ou dados pessoais.**
+Não inclua senhas, tokens, chaves de API ou dados pessoais neste repositório.
