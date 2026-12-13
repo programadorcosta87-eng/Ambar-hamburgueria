@@ -106,7 +106,7 @@ Essas verificações não substituem testes completos em navegadores, auditoria 
 - O carrinho permanece no `sessionStorage` da sessão/aba atual e não é enviado a um servidor.
 - Links externos configurados usam `rel="noopener noreferrer"`.
 - Não há cookies próprios, analytics ou rastreadores de terceiros implementados. Serviços externos de mídia podem receber dados técnicos da conexão, como o endereço IP.
-- O site inclui skip link, landmarks, foco visível, labels, textos alternativos e navegação por teclado.
+- O site inclui skip link, landmarks, foco visível, labels, descrições acessíveis das ilustrações e navegação por teclado.
 - Não há autenticação, processamento remoto de pedidos ou armazenamento em servidor.
 
 Consulte **SECURITY.md** para orientações de segurança e comunicação de vulnerabilidades.
