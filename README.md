@@ -2,20 +2,17 @@
 
 **Projeto demonstrativo** de site institucional e cardápio interativo para uma hamburgueria fictícia.
 
-<https://ambar-hamburgueria.vercel.app/>
-
 Marca, história, nomes, preços, depoimentos, endereço e contatos são **fictícios**. Nenhum pedido real é processado, cobrado ou enviado automaticamente.
-
-![Prévia do site](https://images.unsplash.com/photo-1639020715395-487e2d63b927?auto=format&fit=crop&q=70&w=800)
 
 ## Status e publicação
 
-- **Site em produção:** [ambar-hamburgueria.vercel.app](https://ambar-hamburgueria.vercel.app/)
-- **Hospedagem:** [Vercel](https://vercel.com/)
-- **Código-fonte:** [GitHub — Ambar-hamburgueria](https://github.com/programadorcosta87-eng/Ambar-hamburgueria)
-- **Versão publicada:** 1.0.0 ([release no GitHub](https://github.com/programadorcosta87-eng/Ambar-hamburgueria/releases/tag/v1.0.0))
+- **Hospedagem:** Vercel.
+- **Repositório e versionamento:** GitHub.
+- **Versão:** 1.0.0.
+- **Tipo de publicação:** site estático em produção.
+- **GitHub Pages:** não utilizado.
 
-O GitHub é utilizado para armazenar e versionar o código-fonte. **A hospedagem do site é feita pela Vercel; o projeto não utiliza GitHub Pages.** Portanto, o endereço publicado não é `programadorcosta87-eng.github.io/Ambar-hamburgueria/`.
+O GitHub é utilizado para armazenar e versionar o código-fonte. A hospedagem do site é feita pela Vercel.
 
 ## Objetivo e funcionalidades
 
@@ -29,14 +26,19 @@ Demonstrar um front-end moderno, responsivo, acessível e com foco em segurança
 - Resumo do pedido que pode ser copiado ou preparado para abertura no WhatsApp, quando configurado.
 - Layout responsivo, tema escuro e respeito a `prefers-reduced-motion`.
 
-## Tecnologias
+## Tecnologias e ferramentas
 
 - HTML5 semântico.
 - CSS moderno (variáveis, Grid, Flexbox, animações e `backdrop-filter`).
 - JavaScript vanilla, sem framework ou dependências de npm.
 - SVG inline para ilustrações.
 - Content Security Policy (CSP) e cabeçalhos de segurança configurados.
-- Fotografias do [Unsplash](https://unsplash.com) e vídeo do [Pexels](https://www.pexels.com), sujeitos à disponibilidade de conexão.
+- Git e GitHub para versionamento.
+- GitHub Actions para verificações automatizadas.
+- Vercel para hospedagem e publicação.
+- Python para servidor local e validação estrutural.
+- Node.js para execução opcional com o pacote `serve`.
+- Unsplash e Pexels como provedores de mídia externa.
 
 O projeto é um site estático: não possui backend, banco de dados ou processo de build.
 
@@ -67,13 +69,13 @@ Ambar-hamburgueria/
 
 ### Python
 
+Na pasta do projeto, execute:
+
 ```bash
-git clone https://github.com/programadorcosta87-eng/Ambar-hamburgueria.git
-cd Ambar-hamburgueria
 python3 -m http.server 8080
 ```
 
-Abra <http://localhost:8080> no navegador.
+Depois, abra o endereço local `localhost` na porta `8080` no navegador.
 
 ### Node.js (alternativa)
 
@@ -112,7 +114,7 @@ const CONFIG = Object.freeze({
 
 ## Verificações automatizadas
 
-O workflow [Quality checks](.github/workflows/quality.yml) é executado em pull requests e em atualizações da branch `main`. Ele verifica:
+O workflow **Quality checks**, configurado em `.github/workflows/quality.yml`, é executado em pull requests e em atualizações da branch `main`. Ele verifica:
 
 - Sintaxe JavaScript com `node --check js/app.js`.
 - Arquivos obrigatórios, estrutura HTML, idioma, metadados, IDs duplicados, âncoras e recursos locais.
@@ -136,7 +138,7 @@ Essas verificações são automatizadas e estruturais; não substituem testes co
 - Não há cookies próprios, analytics ou rastreadores de terceiros implementados. O carregamento de imagens e vídeo de serviços externos pode revelar ao respectivo provedor dados técnicos da conexão, como o endereço IP.
 - Como não há backend, o projeto não implementa autenticação, banco de dados ou processamento remoto de pedidos.
 
-Consulte [SECURITY.md](SECURITY.md) para orientações de segurança e comunicação responsável de vulnerabilidades.
+Consulte o arquivo **SECURITY.md** para orientações de segurança e comunicação responsável de vulnerabilidades.
 
 ## Acessibilidade
 
@@ -144,13 +146,9 @@ O projeto inclui recursos como skip link, landmarks, foco visível, labels e tex
 
 ## Hospedagem e publicação
 
-O site público está hospedado na **Vercel**:
+A hospedagem e a publicação do site são realizadas pela **Vercel**. O repositório **GitHub** mantém o código-fonte e o histórico de alterações. A configuração de hospedagem e os cabeçalhos HTTP estão no arquivo `vercel.json`.
 
-**[https://ambar-hamburgueria.vercel.app/](https://ambar-hamburgueria.vercel.app/)**
-
-O repositório GitHub mantém o código-fonte e o histórico de alterações. A configuração de hospedagem e os cabeçalhos HTTP estão no arquivo `vercel.json`.
-
-**GitHub Pages não está sendo utilizado neste projeto.** Não é necessário ativar GitHub Pages nem utilizar o endereço `*.github.io` para acessar o site publicado.
+**GitHub Pages não é utilizado neste projeto.**
 
 ## Limitações conhecidas
 
@@ -164,7 +162,7 @@ O repositório GitHub mantém o código-fonte e o histórico de alterações. A 
 
 Projeto demonstrativo criado para fins educacionais e de portfólio.
 
-O código-fonte é distribuído sob a licença **MIT** (consulte [LICENSE](LICENSE)). Imagens e vídeo de terceiros permanecem sujeitos às respectivas licenças e condições de uso dos provedores; os créditos das fotografias utilizadas estão no rodapé do site e nas referências mantidas no projeto.
+O código-fonte é distribuído sob a licença **MIT** (consulte o arquivo **LICENSE**). Imagens e vídeo de terceiros permanecem sujeitos às respectivas licenças e condições de uso dos provedores; os créditos das fotografias utilizadas estão no rodapé do site e nas referências mantidas no projeto.
 
 ---
 
